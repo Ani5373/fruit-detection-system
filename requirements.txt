@@ -1,0 +1,28 @@
+# YOLOv8 水果检测系统 - 依赖包列表
+# Python 版本要求: 3.8+
+
+# 核心框架
+ultralytics>=8.0.0        # YOLOv8 框架
+torch>=2.0.0              # PyTorch 深度学习框架
+torchvision>=0.15.0       # PyTorch 视觉库
+
+# 图像处理
+opencv-python>=4.8.0      # OpenCV 图像处理
+pillow>=10.0.0            # PIL 图像库
+
+# 数据处理
+numpy>=1.24.0             # 数组计算
+pyyaml>=6.0               # YAML 配置文件解析
+
+# 可视化
+matplotlib>=3.7.0         # 绘图库
+
+# 可选：如果需要 CUDA 加速，确保安装了对应版本的 PyTorch
+# 访问 https://pytorch.org/ 选择合适的 CUDA 版本
+
+flask==3.0.0
+flask-cors==4.0.0
+ultralytics==8.3.235
+pillow==10.1.0
+opencv-python==4.8.1.78
+numpy==1.24.3

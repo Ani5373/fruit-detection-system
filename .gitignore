@@ -1,0 +1,47 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# YOLO训练结果和模型文件（太大）
+runs/
+*.pt
+!yolov8*.pt
+
+# 数据集（太大，不上传）
+data/
+*.zip
+
+# 上传的图片和输出
+backend/uploads/
+backend/outputs/
+*.png
+*.jpg
+*.jpeg
+!README图片可以保留
+
+# Node.js
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp
+compare_*.jpg
